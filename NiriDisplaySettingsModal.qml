@@ -184,7 +184,7 @@ Item {
         }
 
         // Ripple Effect
-        DankRipple { id: projRipple; anchors.fill: parent; cornerRadius: projCard.tlr; rippleColor: Theme.primary }
+        DRipple { id: projRipple; anchors.fill: parent; cornerRadius: projCard.tlr; rippleColor: Theme.primary }
 
         // Badge in Top-Right
         Rectangle {
@@ -235,7 +235,7 @@ Item {
             width: Math.max(0, parent.width - Theme.spacingL * 2)
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 id: projIcon
                 name: projCard.iconName
                 size: 32
@@ -413,7 +413,7 @@ Item {
             }
         }
 
-        DankRipple { id: profRipple; anchors.fill: parent; cornerRadius: profCard.tlr; rippleColor: Theme.primary }
+        DRipple { id: profRipple; anchors.fill: parent; cornerRadius: profCard.tlr; rippleColor: Theme.primary }
 
         RowLayout {
             anchors.fill: parent
@@ -421,7 +421,7 @@ Item {
             anchors.rightMargin: Theme.spacingM
             spacing: Theme.spacingS
 
-            DankIcon {
+            DIcon {
                 name: profCard.iconName
                 size: 18
                 color: profCard.isActive ? Theme.primary : (profCard.hovered ? Theme.primary : Theme.surfaceText)
@@ -442,7 +442,7 @@ Item {
                 Behavior on color { ColorAnimation { duration: 150 } }
             }
 
-            DankIcon { 
+            DIcon { 
                 name: "check_circle"
                 size: 16
                 color: Theme.primary
@@ -541,7 +541,7 @@ Item {
         }
 
         // Ripple Effect
-        DankRipple { id: manualRipple; anchors.fill: parent; cornerRadius: manualCard.tlr; rippleColor: Theme.primary }
+        DRipple { id: manualRipple; anchors.fill: parent; cornerRadius: manualCard.tlr; rippleColor: Theme.primary }
 
         // Status Badge in Bottom-Center (Active/Disabled)
         Rectangle {
@@ -608,7 +608,7 @@ Item {
             spacing: Theme.spacingXS
             opacity: manualCard.isActive ? 1.0 : 0.6
 
-            DankIcon {
+            DIcon {
                 id: manualIcon
                 name: (manualCard.displayData && manualCard.displayData.name && NiriDS.isInternalName(manualCard.displayData.name)) ? "computer" : "tv"
                 size: 32
@@ -639,7 +639,7 @@ Item {
             color: Theme.withAlpha(Theme.surfaceContainerHigh, 0.7)
             visible: manualCard.isLoading
 
-            DankIcon {
+            DIcon {
                 id: spinnerIcon
                 name: "cached"
                 size: 24
@@ -924,7 +924,7 @@ Item {
                                 
                                 Rectangle {
                                     width: 36; height: 36; radius: 18; color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.2)
-                                    DankIcon {
+                                    DIcon {
                                         name: "monitor"
                                         size: 18
                                         color: Theme.primary
@@ -985,7 +985,7 @@ Item {
                                         Behavior on border.color { ColorAnimation { duration: 150 } }
                                     }
                                     
-                                    DankRipple { 
+                                    DRipple { 
                                         id: fsHeaderRefreshRipple; 
                                         anchors.fill: parent; 
                                         cornerRadius: fsHeaderRefreshBtnItem.isLoading ? height / 2 : Theme.cornerRadius
@@ -1001,7 +1001,7 @@ Item {
                                         running: fsHeaderRefreshBtnItem.isLoading
                                     }
 
-                                    DankIcon {
+                                    DIcon {
                                         id: refreshIcon
                                         name: "refresh"
                                         size: 20
@@ -1054,7 +1054,7 @@ Item {
                                         RowLayout {
                                             width: parent.width
                                             spacing: Theme.spacingXS
-                                            DankIcon { name: "grid_view"; size: 14; color: Theme.surfaceText }
+                                            DIcon { name: "grid_view"; size: 14; color: Theme.surfaceText }
                                             StyledText { text: I18n.tr("Project Modes"); font.pixelSize: Theme.fontSizeSmall; font.weight: Font.Bold; color: Theme.surfaceText; Layout.fillWidth: true }
                                         }
 
@@ -1139,7 +1139,7 @@ Item {
                                         RowLayout {
                                             width: parent.width
                                             spacing: Theme.spacingXS
-                                            DankIcon { name: "settings"; size: 14; color: Theme.surfaceText }
+                                            DIcon { name: "settings"; size: 14; color: Theme.surfaceText }
                                             StyledText { text: I18n.tr("Manual Control"); font.pixelSize: Theme.fontSizeSmall; font.weight: Font.Bold; color: Theme.surfaceText; Layout.fillWidth: true }
                                         }
 
@@ -1182,7 +1182,7 @@ Item {
                                         RowLayout {
                                             width: parent.width
                                             spacing: Theme.spacingXS
-                                            DankIcon { name: "display_settings"; size: 14; color: Theme.surfaceText }
+                                            DIcon { name: "display_settings"; size: 14; color: Theme.surfaceText }
                                             StyledText { text: I18n.tr("Display Profiles"); font.pixelSize: Theme.fontSizeSmall; font.weight: Font.Bold; color: Theme.surfaceText; Layout.fillWidth: true }
                                         }
 
@@ -1410,7 +1410,7 @@ Item {
                                     Rectangle {
                                         width: 36; height: 36; radius: 18
                                         color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.2)
-                                        DankIcon {
+                                        DIcon {
                                             name: (customizationOverlay.displayData && NiriDS.isInternalName(customizationOverlay.displayData.name)) ? "computer" : "tv"
                                             size: 18; color: Theme.primary; anchors.centerIn: parent
                                         }
@@ -1455,7 +1455,7 @@ Item {
                                             Behavior on border.color { ColorAnimation { duration: 150 } }
                                         }
 
-                                        DankIcon {
+                                        DIcon {
                                             id: closeIcon
                                             name: "close"
                                             size: 18
@@ -1485,7 +1485,7 @@ Item {
                                             onClicked: root.activeCustomizationDisplay = null
                                         }
 
-                                        DankRipple {
+                                        DRipple {
                                             anchors.fill: parent
                                             cornerRadius: closeMouse.containsMouse || closeMouse.pressed ? height / 2 : Theme.cornerRadius
                                             Behavior on cornerRadius { NumberAnimation { duration: 250; easing.type: Easing.OutBack } }
@@ -1530,7 +1530,7 @@ Item {
 
                                             RowLayout {
                                                 spacing: Theme.spacingXS
-                                                DankIcon { name: "aspect_ratio"; size: 14; color: Theme.primary }
+                                                DIcon { name: "aspect_ratio"; size: 14; color: Theme.primary }
                                                 StyledText {
                                                     text: I18n.tr("Resolution & Refresh Rate")
                                                     font.pixelSize: Theme.fontSizeSmall
@@ -1567,7 +1567,7 @@ Item {
 
                                             RowLayout {
                                                 spacing: Theme.spacingXS
-                                                DankIcon { name: "open_with"; size: 14; color: Theme.primary }
+                                                DIcon { name: "open_with"; size: 14; color: Theme.primary }
                                                 StyledText {
                                                     text: I18n.tr("Scale & Transform")
                                                     font.pixelSize: Theme.fontSizeSmall
@@ -1650,7 +1650,7 @@ Item {
 
                                             RowLayout {
                                                 spacing: Theme.spacingXS
-                                                DankIcon { name: "speed"; size: 14; color: Theme.primary }
+                                                DIcon { name: "speed"; size: 14; color: Theme.primary }
                                                 StyledText {
                                                     text: I18n.tr("Variable Refresh Rate")
                                                     font.pixelSize: Theme.fontSizeSmall
@@ -1693,7 +1693,7 @@ Item {
                                             anchors { fill: parent; leftMargin: Theme.spacingM; rightMargin: Theme.spacingM }
                                             spacing: Theme.spacingS
 
-                                            DankIcon { name: "view_column"; size: 16; color: Theme.surfaceText }
+                                            DIcon { name: "view_column"; size: 16; color: Theme.surfaceText }
 
                                             StyledText {
                                                 text: I18n.tr("Center Single Column")
@@ -1703,7 +1703,7 @@ Item {
                                                 Layout.fillWidth: true
                                             }
 
-                                            DankToggle {
+                                            DToggle {
                                                 id: centerSingleColumnToggle
                                                 checked: {
                                                     if (!customizationOverlay.displayData) return false;

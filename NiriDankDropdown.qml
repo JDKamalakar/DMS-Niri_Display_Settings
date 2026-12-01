@@ -4,6 +4,7 @@ import QtQuick.Controls
 import Quickshell
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 Item {
     id: root
@@ -160,7 +161,7 @@ Item {
             anchors.rightMargin: Theme.spacingS
             spacing: Theme.spacingS
 
-            DankIcon {
+            DIcon {
                 name: root.optionIconMap[root.currentValue] ?? ""
                 size: 18
                 color: Theme.surfaceText
@@ -180,7 +181,7 @@ Item {
             }
         }
 
-        DankIcon {
+        DIcon {
             id: expandIcon
 
             name: dropdownMenu.visible ? "expand_less" : "expand_more"
@@ -315,7 +316,7 @@ Item {
                     radius: Theme.cornerRadius
                     color: root.usePopupTransparency ? Theme.withAlpha(Theme.surfaceContainerHigh, Theme.popupTransparency) : Theme.surfaceContainerHigh
 
-                    DankTextField {
+                    DTextField {
                         id: searchField
 
                         anchors.fill: parent
@@ -387,7 +388,7 @@ Item {
                     }
                 }
 
-                DankListView {
+                DListView {
                     id: listView
 
                     width: parent.width
@@ -429,7 +430,7 @@ Item {
                             anchors.verticalCenter: parent.verticalCenter
                             spacing: Theme.spacingS
 
-                            DankIcon {
+                            DIcon {
                                 name: delegateRoot.iconName
                                 size: 18
                                 color: delegateRoot.isCurrentValue ? Theme.primary : Theme.surfaceText
