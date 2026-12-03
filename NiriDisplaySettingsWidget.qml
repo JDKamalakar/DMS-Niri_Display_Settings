@@ -223,7 +223,7 @@ PluginComponent {
                     anchors.fill: parent; anchors.margins: Theme.spacingM; spacing: Theme.spacingM
                     Rectangle {
                         width: 36; height: 36; radius: 18; color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.2)
-                        DankIcon {
+                        DIcon {
                             name: "monitor"
                             size: 18
                             color: Theme.primary
@@ -293,7 +293,7 @@ PluginComponent {
                             running: refreshBtnItem.isLoading
                         }
 
-                        DankIcon {
+                        DIcon {
                             id: refreshIcon
                             name: "refresh"
                             size: 20
@@ -312,7 +312,7 @@ PluginComponent {
                             }
                         }
 
-                        DankRipple {
+                        DRipple {
                             id: refreshRipple
                             rippleColor: Theme.primary
                             cornerRadius: refreshBtnItem.isLoading ? height / 2 : Theme.cornerRadius
@@ -343,7 +343,7 @@ PluginComponent {
                     RowLayout {
                         anchors.left: parent.left; anchors.right: parent.right; anchors.leftMargin: 4; anchors.rightMargin: 4
                         spacing: Theme.spacingXS; width: parent.width
-                        DankIcon { name: "grid_view"; size: 14; color: Theme.surfaceText }
+                        DIcon { name: "grid_view"; size: 14; color: Theme.surfaceText }
                         StyledText { text: I18n.tr("Project Modes"); font.pixelSize: Theme.fontSizeSmall; font.weight: Font.Bold; color: Theme.surfaceText; Layout.fillWidth: true }
                     }
 
@@ -415,7 +415,7 @@ PluginComponent {
                     RowLayout {
                         anchors.left: parent.left; anchors.right: parent.right; anchors.leftMargin: 4; anchors.rightMargin: 4
                         spacing: Theme.spacingXS; width: parent.width
-                        DankIcon { name: "tune"; size: 14; color: Theme.surfaceText }
+                        DIcon { name: "tune"; size: 14; color: Theme.surfaceText }
                         StyledText { text: I18n.tr("Manual Control"); font.pixelSize: Theme.fontSizeSmall; font.weight: Font.Bold; color: Theme.surfaceText; Layout.fillWidth: true }
                     }
 
@@ -492,9 +492,9 @@ PluginComponent {
                                     }
                                 }
 
-                                DankRipple { id: pRip; anchors.fill: parent; cornerRadius: cardBg.tlrAnim; rippleColor: Theme.primary }
+                                DRipple { id: pRip; anchors.fill: parent; cornerRadius: cardBg.tlrAnim; rippleColor: Theme.primary }
 
-                                DankIcon {
+                                DIcon {
                                     id: iIcon
                                     name: (modelData && modelData.name && NiriDS.isInternalName(modelData.name)) ? "computer" : "tv"
                                     size: Theme.iconSize - 4
@@ -535,7 +535,7 @@ PluginComponent {
                                         visible: !manualItem.isLoading
                                     }
 
-                                    DankIcon {
+                                    DIcon {
                                         id: spinnerIcon
                                         name: "cached"
                                         size: 14
@@ -609,7 +609,7 @@ PluginComponent {
                     RowLayout {
                         anchors.left: parent.left; anchors.right: parent.right; anchors.leftMargin: 4; anchors.rightMargin: 4
                         spacing: Theme.spacingXS; width: parent.width
-                        DankIcon { name: "display_settings"; size: 14; color: Theme.surfaceText }
+                        DIcon { name: "display_settings"; size: 14; color: Theme.surfaceText }
                         StyledText { text: I18n.tr("Display Profiles"); font.pixelSize: Theme.fontSizeSmall; font.weight: Font.Bold; color: Theme.surfaceText; Layout.fillWidth: true }
                     }
 

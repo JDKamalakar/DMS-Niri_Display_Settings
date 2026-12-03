@@ -7,6 +7,7 @@ import qs.Widgets
 import qs.Modules.Plugins
 import qs.Modules.Settings.Widgets
 import qs.Services
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -22,7 +23,7 @@ PluginSettings {
         spacing: Theme.spacingXS
         leftPadding: Theme.spacingM
 
-        DankIcon {
+        DIcon {
             name: iconName
             size: 16
             color: Theme.primary
@@ -106,7 +107,7 @@ PluginSettings {
             Row {
                 spacing: Theme.spacingXS
                 leftPadding: Theme.spacingM
-                DankIcon {
+                DIcon {
                     name: "cable"
                     size: 16
                     color: Theme.primary
@@ -155,7 +156,7 @@ PluginSettings {
                                 color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.15)
                                 Layout.alignment: Qt.AlignVCenter
 
-                                DankIcon {
+                                DIcon {
                                     name: "settings_input_hdmi"
                                     size: 18
                                     color: Theme.primary
@@ -172,7 +173,7 @@ PluginSettings {
                             }
                         }
 
-                        DankDropdown {
+                        DDropdown {
                             id: connectionDropdown
                             property string settingKey: "connectionAction"
                             property string defaultValue: "show_menu"
@@ -234,7 +235,7 @@ PluginSettings {
                             Layout.alignment: Qt.AlignVCenter
                             Behavior on color { ColorAnimation { duration: 150 } }
 
-                            DankIcon {
+                            DIcon {
                                 name: "security"
                                 size: 18
                                 color: fallbackToggle.checked ? Theme.primary : Theme.surfaceVariantText
@@ -251,7 +252,7 @@ PluginSettings {
                             StyledText { text: I18n.tr("Automatically re-enable the laptop screen if all external monitors are disconnected"); font.pixelSize: Theme.fontSizeSmall; color: Theme.surfaceVariantText; Layout.fillWidth: true; elide: Text.ElideRight }
                         }
 
-                        DankToggle {
+                        DToggle {
                             id: fallbackToggle
                             Layout.alignment: Qt.AlignVCenter
                             property string settingKey: "enableFallback"
@@ -298,7 +299,7 @@ PluginSettings {
                             Layout.alignment: Qt.AlignVCenter
                             Behavior on color { ColorAnimation { duration: 150 } }
 
-                            DankIcon {
+                            DIcon {
                                 name: "desktop_access_disabled"
                                 size: 18
                                 color: disableInternalToggle.checked ? Theme.primary : Theme.surfaceVariantText
@@ -315,7 +316,7 @@ PluginSettings {
                             StyledText { text: I18n.tr("Remove the internal display option and 'Internal Only' profile selection from UIs"); font.pixelSize: Theme.fontSizeSmall; color: Theme.surfaceVariantText; Layout.fillWidth: true; elide: Text.ElideRight }
                         }
 
-                        DankToggle {
+                        DToggle {
                             id: disableInternalToggle
                             Layout.alignment: Qt.AlignVCenter
                             property string settingKey: "disableInternalOption"
@@ -362,7 +363,7 @@ PluginSettings {
                             Layout.alignment: Qt.AlignVCenter
                             Behavior on color { ColorAnimation { duration: 150 } }
 
-                            DankIcon {
+                            DIcon {
                                 name: "view_carousel"
                                 size: 18
                                 color: profilesToggle.checked ? Theme.primary : Theme.surfaceVariantText
@@ -379,7 +380,7 @@ PluginSettings {
                             StyledText { text: I18n.tr("Show saved display configuration profiles under the manual controls section"); font.pixelSize: Theme.fontSizeSmall; color: Theme.surfaceVariantText; Layout.fillWidth: true; elide: Text.ElideRight }
                         }
 
-                        DankToggle {
+                        DToggle {
                             id: profilesToggle
                             Layout.alignment: Qt.AlignVCenter
                             property string settingKey: "showDisplayProfiles"
@@ -429,7 +430,7 @@ PluginSettings {
                                 color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.15)
                                 Layout.alignment: Qt.AlignVCenter
 
-                                DankIcon {
+                                DIcon {
                                     name: "display_settings"
                                     size: 18
                                     color: Theme.primary
@@ -446,7 +447,7 @@ PluginSettings {
                             }
                         }
 
-                        DankTextField {
+                        DTextField {
                             id: fallbackDisplayField
                             property string settingKey: "fallbackDisplay"
                             property string defaultValue: ""
@@ -614,7 +615,7 @@ PluginSettings {
                             scale: openModalMa.pressed ? 0.94 : (isHovered ? 1.02 : 1.0)
                             Behavior on scale { NumberAnimation { duration: 150; easing.type: Easing.OutBack } }
 
-                            DankRipple {
+                            DRipple {
                                 id: openModalRip
                                 anchors.fill: parent
                                 cornerRadius: parent.radius
@@ -626,7 +627,7 @@ PluginSettings {
                                 anchors.centerIn: parent
                                 spacing: 6
 
-                                DankIcon {
+                                DIcon {
                                     name: "open_in_new"
                                     size: 16
                                     color: Theme.primary
@@ -765,7 +766,7 @@ PluginSettings {
                         anchors.verticalCenter: parent.verticalCenter
                         spacing: Theme.spacingXS
 
-                        DankIcon {
+                        DIcon {
                             name: "extension"
                             size: 16
                             color: Theme.primary
@@ -781,7 +782,7 @@ PluginSettings {
                         }
                     }
 
-                    DankIcon {
+                    DIcon {
                         anchors.right: parent.right
                         anchors.rightMargin: Theme.spacingM
                         anchors.verticalCenter: parent.verticalCenter

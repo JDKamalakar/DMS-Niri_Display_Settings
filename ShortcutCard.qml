@@ -4,6 +4,7 @@ import QtQuick.Shapes
 import Quickshell
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 Item {
     id: card
@@ -70,7 +71,7 @@ Item {
         }
     }
 
-    DankRipple { id: pRip; anchors.fill: parent; cornerRadius: cardBg.tlrAnim; rippleColor: Theme.primary }
+    DRipple { id: pRip; anchors.fill: parent; cornerRadius: cardBg.tlrAnim; rippleColor: Theme.primary }
 
     RowLayout {
         anchors.fill: parent
@@ -78,7 +79,7 @@ Item {
         anchors.rightMargin: 12
         spacing: Theme.spacingS
 
-        DankIcon {
+        DIcon {
             name: card.iconName
             size: 18
             color: card.disabled ? Theme.withAlpha(Theme.surfaceText, 0.4) : (card.isActive ? Theme.primary : Theme.surfaceVariantText)
@@ -96,7 +97,7 @@ Item {
             Behavior on color { ColorAnimation { duration: 150 } }
         }
 
-        DankIcon { 
+        DIcon { 
             name: "check_circle"; size: 16; color: Theme.primary
             scale: card.isActive ? 1.0 : 0.0
             opacity: card.isActive ? 1.0 : 0.0
