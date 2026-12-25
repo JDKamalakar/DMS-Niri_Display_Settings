@@ -1540,7 +1540,7 @@ Item {
                                                 }
                                             }
 
-                                            NiriDankDropdown {
+                                            NiriDropdown {
                                                 id: resDropdown
                                                 Layout.fillWidth: true
                                                 dropdownWidth: parent.width
@@ -1589,7 +1589,7 @@ Item {
                                                         font.pixelSize: Theme.fontSizeSmall
                                                         color: Theme.surfaceVariantText
                                                     }
-                                                    NiriDankDropdown {
+                                                    NiriDropdown {
                                                         id: scaleDrop
                                                         Layout.fillWidth: true
                                                         dropdownWidth: parent.width
@@ -1615,7 +1615,7 @@ Item {
                                                         font.pixelSize: Theme.fontSizeSmall
                                                         color: Theme.surfaceVariantText
                                                     }
-                                                    NiriDankDropdown {
+                                                    NiriDropdown {
                                                         id: transformDrop
                                                         Layout.fillWidth: true
                                                         dropdownWidth: parent.width
@@ -1660,7 +1660,7 @@ Item {
                                                 }
                                             }
 
-                                            NiriDankDropdown {
+                                            NiriDropdown {
                                                 id: vrrDrop
                                                 Layout.fillWidth: true
                                                 dropdownWidth: parent.width

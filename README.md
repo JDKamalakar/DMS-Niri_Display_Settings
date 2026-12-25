@@ -8,7 +8,7 @@
 
 ### Advanced Display & Output Management for Niri Wayland Compositor
 
-Quickly toggle, manage, and configure display outputs, profiles, and arrangements directly in the Dank Material Shell for Niri.
+Quickly toggle, manage, and configure display outputs, profiles, and arrangements directly in DMS for Niri.
 
 [![DMS Compatible](https://img.shields.io/badge/DMS-Compatible-purple.svg?labelColor=27303D)](https://github.com/Dank-Material-Shell)
 [![License](https://img.shields.io/badge/License-DMS-blue.svg?labelColor=27303D&color=0877d2)](https://github.com/DankMaterialShell)
@@ -18,7 +18,7 @@ Quickly toggle, manage, and configure display outputs, profiles, and arrangement
 
 <div align="left">
 
-- **Dank Material Shell (DMS)** environment installed and active (`>= 1.5`).
+- **DMS** environment installed and active (`>= 2.0.0`).
 - **Niri Wayland Compositor** running as your desktop window manager.
 - `wl-mirror` utility for display mirroring features.
 
@@ -40,7 +40,7 @@ dms plugins install niriDSA
 - **Display Profiles**: Quick profile switching for *Internal Only*, *External Only*, *Extend*, and *Mirror*.
 - **Hotplug Management**: Auto-show settings modal or auto-apply profiles when external monitors are connected or disconnected.
 - **Laptop Screen Protection**: Automatically enables laptop display when external screens are unplugged.
-- **Material UI Aesthetics**: Seamless glassmorphic modal and control center widget tailored for Dank Material Shell.
+- **Material UI Aesthetics**: Seamless glassmorphic modal and control center widget tailored for DMS.
 - **IPC Remote Control**: Full IPC support to bind keys directly in `niri` config.
 
 </div>
@@ -98,11 +98,11 @@ This plugin (`niriDSA`) expands upon basic Niri display toggling concept (origin
 - **Advanced Per-Output Customization**: Individual control of Resolution, Refresh Rate, Fractional Scaling, Transform/Rotation, Variable Refresh Rate (VRR, On-Demand), and Column centering.
 - **Reactive Architecture**: Replaced interval polling with direct reactive signal bindings (`NiriService.outputs`) for zero-lag hotplug response and minimal system footprint.
 - **Display Profiles & Auto-Matching**: Automated display profile detection, profile auto-select based on connected hardware setups, and single-screen/multi-monitor management.
-- **Enhanced UI**: Glassmorphic fullscreen dashboard card, search-enabled `NiriDankDropdown`, customizable backdrop dimming, and UI transparency options.
+- **Enhanced UI**: Glassmorphic fullscreen dashboard card, search-enabled `NiriDropdown`, customizable backdrop dimming, and UI transparency options.
 
 ### Credits & Acknowledgments
 
-Built with ❤️ for the [Dank Material Shell](https://github.com/DankMaterialShell) community. Original Niri display toggle inspiration credited to `hthienloc-niriDS`.
+Built with ❤️ for the [DMS](https://github.com/DankMaterialShell) community. Original Niri display toggle inspiration credited to `hthienloc-niriDS`.
 
 <a href="https://github.com/JDKamalakar/DMS-Niri_Display_Settings/graphs/contributors">
     <img src="https://contrib.rocks/image?repo=JDKamalakar/DMS-Niri_Display_Settings" alt="Niri Display Settings contributors" title="Niri Display Settings contributors" width="100"/>
@@ -110,6 +110,6 @@ Built with ❤️ for the [Dank Material Shell](https://github.com/DankMaterialS
 
 ### 📜 License
 
-Part of DankMaterialShell. Check the main repository for license information.
+Part of DMS. Check the main repository for license information.
 
 </div>
